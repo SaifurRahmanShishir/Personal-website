@@ -2,7 +2,7 @@
 
 # MD Saifur Rahman Mazumder
 
-Source for my personal academic website: **https://saifurrahmanshishir.github.io**
+Source for my personal academic website: **[https://saifurrahmanshishir.github.io](https://saifurrahmanshishir.github.io/Personal-website/)**
 
 I'm a PhD student in Data Science at The University of Texas at El Paso, working on fast tree-based learning, certified robustness, and learning from noisy and imbalanced data.
 
