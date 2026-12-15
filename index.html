@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD Saifur Rahman Mazumder</title>
+<meta name="description" content="MD Saifur Rahman Mazumder, PhD student in Data Science at The University of Texas at El Paso. Research on fast tree-based learning, certified robustness, and learning from noisy and imbalanced data.">
+<link rel="canonical" href="https://saifurrahmanshishir.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MD Saifur Rahman Mazumder">
+<meta property="og:description" content="PhD student in Data Science at The University of Texas at El Paso. Fast tree-based learning, certified robustness, and learning from noisy and imbalanced data.">
+<meta property="og:url" content="https://saifurrahmanshishir.github.io/">
+<meta property="og:image" content="https://saifurrahmanshishir.github.io/img/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1b1e23,#e4e7eb);--mute:light-dark(#5b6370,#9aa3ae);--line:light-dark(#e3e6ea,#2a2f36);--soft:light-dark(#f4f6f8,#1a1e23);--acc:light-dark(#1d5fb4,#7fb0f0);--accsoft:light-dark(#e8f0fb,#1b2a3d);--serif:"Source Serif 4",Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,3vw,32px);margin-bottom:20px}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:max(4vw,16px)}
+section{padding-block:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{background:color-mix(in srgb,var(--bg) 92%,transparent);border-bottom:1px solid var(--line);z-index:10}
+@media (min-width:900px){.nav{position:sticky;top:0;backdrop-filter:blur(8px)}}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 20px;min-height:60px}
+.nav .me{font-family:var(--serif);font-weight:600;font-size:19px;color:var(--ink)}
+.nav .me b{font-weight:600;color:var(--acc)}
+.nav .links{display:flex;gap:2px;margin-right:-10px}
+.nav .links a{flex:none;color:var(--ink);font-size:15px;padding:10px;border-radius:6px}
+.nav .links a:hover{background:var(--soft);text-decoration:none}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#about">Saifur Rahman <b>Mazumder</b></a>
+    <div class="links scroll"><a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#cv">Education &amp; experience</a><a href="#life">Life</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+
+<main>
+<style>
+#about{border-top:0;padding-top:clamp(36px,6vw,72px)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:clamp(28px,5vw,64px);align-items:start}
+.about h1{font-size:clamp(34px,4.6vw,46px);line-height:1.05;letter-spacing:-.01em}
+.role{margin:10px 0 22px;color:var(--mute);font-size:17px}
+.about p{margin:0 0 14px;max-width:40em}
+.social{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;padding:0;list-style:none;font-weight:500}
+.social a{display:inline-block;padding:8px 0}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.interests span{font-size:14px;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.photo{margin:0}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.08)}
+.photo figcaption{margin-top:12px;font-size:14px;color:var(--mute);line-height:1.5}
+@media (max-width:720px){.about{grid-template-columns:minmax(0,1fr)}.photo{order:-1;width:min(220px,60%)}}
+</style>
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h1>MD Saifur Rahman Mazumder</h1>
+      <p class="role">PhD Student in Data Science, The University of Texas at El Paso</p>
+      <p>I'm a PhD student at The University of Texas at El Paso (UTEP), advised by Dr. Feng Yu. I work on machine learning models that train faster and stay reliable when the data is noisy, imbalanced or adversarial.</p>
+      <p>Most of my time goes into DICS, a data-informed way to choose splits in decision trees, random forests and gradient boosting, and into making certified robustness cheaper to compute for neural networks. In summer 2026 I was an SRP Research Fellow with the Sustainable Horizons Institute, working with Dr. Shu Hu at Purdue University on imbalanced deepfake detection.</p>
+      <p>Before the PhD, I spent about two and a half years as a data scientist at Insightin Technology in Dhaka, building models on health plan data. I hold a BS and an MS in Applied Statistics from the University of Dhaka.</p>
+      <ul class="social">
+        <li><a href="mailto:mmazumder@miners.utep.edu">Email</a></li>
+        <li><a href="cv.pdf">CV</a></li>
+        <li><a href="https://scholar.google.com/citations?user=VRq9UuoAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://github.com/SaifurRahmanShishir">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/md-saifur-rahman-mazumder">LinkedIn</a></li>
+      </ul>
+      <div class="interests" aria-label="Research interests"><span>Machine learning</span><span>Tree-based methods</span><span>Certified robustness</span><span>Imbalanced and noisy data</span><span>Survival analysis</span></div>
+    </div>
+    <figure class="photo">
+      <img src="img/portrait.jpg" alt="Portrait of Saifur Rahman Mazumder, smiling, with hot air balloons behind him" width="600" height="750">
+      <figcaption>El Paso, Texas<br>mmazumder@miners.utep.edu</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.news li:last-child{border-bottom:0}
+.news time{color:var(--mute);font-weight:500;font-size:15px;padding-top:1px}
+@media (max-width:520px){.news li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="news">
+  <div class="wrap">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>Aug 2026</time><span>Our paper on DICS, a faster way to choose splits in decision trees, is now <a href="https://arxiv.org/abs/2608.20254">on arXiv</a>.</span></li>
+      <li><time>Summer 2026</time><span>Spent ten weeks as an SRP Research Fellow at the Sustainable Horizons Institute, with Dr. Shu Hu (Purdue) and Dr. Feng Yu.</span></li>
+      <li><time>Jul 2026</time><span>Presented our feature selection paper at ICECET 2026 and chaired a session there.</span></li>
+      <li><time>2026</time><span>Joined the review committee for ACDSA 2027.</span></li>
+      <li><time>2026</time><span>Received the Arleigh B. and Maxie G. Templeton Endowed Scholarship at UTEP.</span></li>
+      <li><time>2026</time><span>Received a Graduate Student Research Grant from the UTEP College of Science.</span></li>
+      <li><time>Apr 2026</time><span>Laplace-Bridged Randomized Smoothing is now <a href="https://arxiv.org/abs/2604.24993">on arXiv</a>.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.areas h3{font-size:20px;margin-bottom:8px}
+.areas p{margin:0;font-size:15.5px}
+.areas p+p{margin-top:10px;color:var(--mute)}
+@media (max-width:820px){.areas{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="areas">
+      <div>
+        <h3>Fast tree-based learning</h3>
+        <p>Decision trees spend most of their training time searching for split points. DICS (Data-Informed Centroid Splitting) uses centroids from the data to build a small, reusable set of candidate splits and leaves the tree objective unchanged. It now covers single trees, random forests and gradient boosting, and I'm building a regression version.</p>
+        <p>On five real datasets, a DICS decision tree trains 2–23x faster than a standard decision tree. The boosted version is up to 20.5x faster than XGBoost and 8.0x faster than LightGBM.</p>
+      </div>
+      <div>
+        <h3>Certified robustness</h3>
+        <p>Randomized smoothing can prove that a classifier's prediction won't change under small input perturbations, but each certificate needs many noisy samples. With Miao Lin and colleagues, I work on Laplace-Bridged Randomized Smoothing, which aims to make certification faster.</p>
+        <p>Supported by a Graduate Student Research Grant from the UTEP College of Science.</p>
+      </div>
+      <div>
+        <h3>Noisy and imbalanced data</h3>
+        <p>I've built robust subspace layers that help encoder-decoder models handle noisy and missing inputs, and co-authored an unsupervised feature selection method based on robust autoencoders and adaptive graph learning.</p>
+        <p>At SRP, I developed a multi-task balanced loss for deepfake and AI-generated face detection. Under severe class imbalance on FF++ and AI-Face, it raised overall accuracy by up to 187%.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pubs h3{font-family:var(--serif);font-size:22px;color:var(--mute);margin:8px 0 4px}
+.pubs ol{list-style:none;margin:0 0 20px;padding:0}
+.pub{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pub:last-child{border-bottom:0}
+.badge{align-self:start;text-align:center;font-size:13px;font-weight:600;padding:5px 6px;border-radius:5px;background:var(--accsoft);color:var(--acc)}
+.badge.conf{background:light-dark(#e9f5ee,#18291f);color:light-dark(#1e7a46,#7fd0a0)}
+.badge.jour{background:light-dark(#f6eee6,#2a2119);color:light-dark(#9a5a1c,#e3b07c)}
+.badge.talk{background:var(--soft);color:var(--mute)}
+.pub .t{display:block;font-weight:600;line-height:1.4}
+.pub .a,.pub .v{display:block;font-size:15px}
+.pub .a b{font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.pub .v{color:var(--mute);font-style:italic}
+.btns{margin-top:8px}
+.btns a,.btns summary,.btns .note{display:inline-block;margin:0 4px 6px 0;font-size:13px;font-weight:500;padding:3px 10px;border:1px solid var(--line);border-radius:4px;color:var(--ink);cursor:pointer;list-style:none;line-height:1.6}
+.btns a:hover,.btns summary:hover{border-color:var(--acc);color:var(--acc);text-decoration:none}
+.btns summary::-webkit-details-marker{display:none}
+.btns .note{cursor:default;border-color:transparent;background:var(--soft);color:var(--mute)}
+.btns details{display:inline}
+.btns details[open] summary{border-color:var(--acc);color:var(--acc)}
+.bib{position:relative;margin:2px 0 6px}
+.bib pre{margin:0;padding:40px 14px 12px;background:var(--soft);border-radius:6px;font-size:13px;line-height:1.5;overflow-x:auto}
+.bib button{position:absolute;top:6px;right:6px;font:500 13px/1 "Inter",sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);cursor:pointer}
+@media (max-width:520px){.pub{grid-template-columns:minmax(0,1fr);gap:8px}.badge{justify-self:start;padding:3px 10px}}
+</style>
+<section id="publications">
+  <div class="wrap pubs">
+    <h2>Publications</h2>
+    <h3>2026</h3>
+    <ol>
+      <li class="pub"><span class="badge">arXiv</span><div>
+        <span class="t">DICS: Data-Informed Centroid Splitting for Decision Tree Classifiers</span>
+        <span class="a"><b>MD Saifur Rahman Mazumder</b>, Feng Yu</span>
+        <span class="v">arXiv preprint arXiv:2608.20254, 2026</span>
+        <div class="btns"><a href="https://arxiv.org/abs/2608.20254">arXiv</a><a href="https://arxiv.org/pdf/2608.20254">PDF</a><details><summary>BibTeX</summary><div class="bib"><button type="button">Copy</button><pre>@article{mazumder2026dics,
+  title   = {DICS: Data-Informed Centroid Splitting for Decision Tree Classifiers},
+  author  = {Mazumder, MD Saifur Rahman and Yu, Feng},
+  journal = {arXiv preprint arXiv:2608.20254},
+  year    = {2026}
+}</pre></div></details></div>
+      </div></li>
+      <li class="pub"><span class="badge">arXiv</span><div>
+        <span class="t">Laplace-Bridged Randomized Smoothing for Fast Certified Robustness</span>
+        <span class="a">Miao Lin, <b>MD Saifur Rahman Mazumder</b>, Feng Yu, Daniel Takabi, Rui Ning</span>
+        <span class="v">arXiv preprint arXiv:2604.24993, 2026</span>
+        <div class="btns"><a href="https://arxiv.org/abs/2604.24993">arXiv</a><a href="https://arxiv.org/pdf/2604.24993">PDF</a><details><summary>BibTeX</summary><div class="bib"><button type="button">Copy</button><pre>@article{lin2026laplace,
+  title   = {Laplace-Bridged Randomized Smoothing for Fast Certified Robustness},
+  author  = {Lin, Miao and Mazumder, MD Saifur Rahman and Yu, Feng and Takabi, Daniel and Ning, Rui},
+  journal = {arXiv preprint arXiv:2604.24993},
+  year    = {2026}
+}</pre></div></details></div>
+      </div></li>
+      <li class="pub"><span class="badge conf">ICECET</span><div>
+        <span class="t">Unsupervised Feature Selection via Robust Autoencoder and Adaptive Graph Learning</span>
+        <span class="a">Feng Yu, <b>MD Saifur Rahman Mazumder</b>, Ying Su, Oscar Contreras Velasco</span>
+        <span class="v">International Conference on Electrical, Computer and Energy Technologies (ICECET), IEEE, 2026</span>
+        <div class="btns"><a href="https://doi.org/10.1109/ICECET65726.2026.11632773">DOI</a><span class="note">Oral presentation</span><details><summary>BibTeX</summary><div class="bib"><button type="button">Copy</button><pre>@inproceedings{yu2026unsupervised,
+  title     = {Unsupervised Feature Selection via Robust Autoencoder and Adaptive Graph Learning},
+  author    = {Yu, Feng and Mazumder, MD Saifur Rahman and Su, Ying and Contreras Velasco, Oscar},
+  booktitle = {International Conference on Electrical, Computer and Energy Technologies (ICECET)},
+  publisher = {IEEE},
+  year      = {2026},
+  doi       = {10.1109/ICECET65726.2026.11632773}
+}</pre></div></details></div>
+      </div></li>
+    </ol>
+    <h3>2022</h3>
+    <ol>
+      <li class="pub"><span class="badge jour">Journal</span><div>
+        <span class="t">Rapid Consumption Survey Methodology: An Empirical Study in Bangladesh</span>
+        <span class="a"><b>MD Saifur Rahman Mazumder</b>, Md Israt Rayhan</span>
+        <span class="v">South Asian Survey, SAGE Journals, 2022</span>
+        <div class="btns"><a href="https://doi.org/10.1177/09715231221087012">DOI</a><details><summary>BibTeX</summary><div class="bib"><button type="button">Copy</button><pre>@article{mazumder2022rapid,
+  title   = {Rapid Consumption Survey Methodology: An Empirical Study in Bangladesh},
+  author  = {Mazumder, MD Saifur Rahman and Rayhan, Md Israt},
+  journal = {South Asian Survey},
+  publisher = {SAGE Publications},
+  year    = {2022},
+  doi     = {10.1177/09715231221087012}
+}</pre></div></details></div>
+      </div></li>
+    </ol>
+    <h3>Talks and posters</h3>
+    <ol>
+      <li class="pub"><span class="badge talk">Oral</span><div>
+        <span class="t">Unsupervised Feature Selection via Robust Autoencoder and Adaptive Graph Learning</span>
+        <span class="v">ICECET 2026</span>
+      </div></li>
+      <li class="pub"><span class="badge talk">Poster</span><div>
+        <span class="t">Implementation of LightGBM and XGBoost to Survival Data under AFT Model</span>
+        <span class="a"><b>MD Saifur Rahman Mazumder</b>, Md Hasinur Rahaman Khan</span>
+        <span class="v">43rd Annual Conference of the International Society for Clinical Biostatistics (ISCB), Newcastle University, UK, 2022</span>
+        <div class="btns"><span class="note">ISCB Conference Award for Scientists</span></div>
+      </div></li>
+      <li class="pub"><span class="badge talk">Poster</span><div>
+        <span class="t">Poster presentation</span>
+        <span class="v">2nd International Conference on Applied Statistics, ISRT, University of Dhaka, 2019</span>
+      </div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.dek{margin:-8px 0 28px;color:var(--mute);max-width:40em}
+.cv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,56px)}
+.cv h3{font-size:20px;margin-bottom:14px}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl li:first-child::before{background:var(--acc)}
+.tl .d{display:block;font-size:14px;color:var(--mute);font-weight:500}
+.tl b{display:block;font-weight:600}
+.tl span:last-child{display:block;font-size:15px;color:var(--mute)}
+.hs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,56px);margin-top:clamp(36px,5vw,52px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.hs h3{font-size:20px;margin-bottom:6px}
+.hs ul{list-style:none;margin:0;padding:0}
+.hs li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hs li:last-child{border-bottom:0}
+.hs .y{color:var(--mute)}
+.hs b{font-weight:600;display:block}
+.hs small{display:block;color:var(--mute);font-size:14px}
+.skills{margin:clamp(28px,4vw,40px) 0 0;font-size:15px;color:var(--mute)}
+.skills b{color:var(--ink);font-weight:600}
+@media (max-width:760px){.cv,.hs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cv">
+  <div class="wrap">
+    <h2>Education and experience</h2>
+    <p class="dek">From survey statistics in Dhaka, through industry data science, to machine learning research in El Paso.</p>
+    <div class="cv">
+      <div>
+        <h3>Education</h3>
+        <ol class="tl">
+          <li><span class="d">2024 – present</span><b>PhD in Data Science</b><span>The University of Texas at El Paso. Advisor: Dr. Feng Yu</span></li>
+          <li><span class="d">2020 – 2022</span><b>MS in Applied Statistics</b><span>Institute of Statistical Research and Training, University of Dhaka. NST Fellowship</span></li>
+          <li><span class="d">2016 – 2019</span><b>BS in Applied Statistics</b><span>Institute of Statistical Research and Training, University of Dhaka</span></li>
+        </ol>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ol class="tl">
+          <li><span class="d">May 2025 – present</span><b>Graduate Research Associate</b><span>The University of Texas at El Paso</span></li>
+          <li><span class="d">Jun – Aug 2026</span><b>SRP Research Fellow</b><span>Sustainable Horizons Institute, with Dr. Shu Hu (Purdue University)</span></li>
+          <li><span class="d">Sep 2024 – Apr 2025</span><b>Graduate Teaching Assistant</b><span>The University of Texas at El Paso</span></li>
+          <li><span class="d">Feb 2024 – Jul 2024</span><b>Senior Data Scientist</b><span>Insightin Technology, Dhaka</span></li>
+          <li><span class="d">Jan 2022 – Jan 2024</span><b>Data Scientist</b><span>Insightin Technology, Dhaka</span></li>
+          <li><span class="d">Sep 2021 – Oct 2021</span><b>Jr. Software Engineer (Data Science)</b><span>Shohoj, Dhaka</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs">
+      <div>
+        <h3>Honors</h3>
+        <ul>
+          <li><span class="y">2026</span><span><b>Arleigh B. and Maxie G. Templeton Endowed Scholarship</b><small>The University of Texas at El Paso</small></span></li>
+          <li><span class="y">2026</span><span><b>SRP Fellowship</b><small>Sustainable Horizons Institute, supported by the NSF under the NAIRR Pilot program</small></span></li>
+          <li><span class="y">2026</span><span><b>Graduate Student Research Grant</b><small>College of Science, UTEP</small></span></li>
+          <li><span class="y">2022</span><span><b>Conference Award for Scientists</b><small>International Society for Clinical Biostatistics</small></span></li>
+          <li><span class="y">2020–21</span><span><b>NST Fellowship</b><small>Ministry of National Science and Technology, Bangladesh</small></span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service</h3>
+        <ul>
+          <li><span class="y">2026</span><span><b>Reviewer</b><small>ACDSA 2027, International Conference on Artificial Intelligence, Computer, Data Sciences and Applications</small></span></li>
+          <li><span class="y">2026</span><span><b>Session chair</b><small>ICECET 2026, International Conference on Electrical, Computer and Energy Technologies</small></span></li>
+          <li><span class="y">2019</span><span><b>Volunteer</b><small>2nd International Conference on Applied Statistics, University of Dhaka</small></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="skills"><b>Tools:</b> Python, R, C++, PyTorch, TensorFlow, Keras, PySpark, SQL, PostgreSQL, MongoDB, Docker, Flask, Streamlit, Power BI, Stata, LaTeX</p>
+  </div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0}
+.gal figure{margin:0}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:var(--soft)}
+.gal figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+@media (max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="life">
+  <div class="wrap">
+    <h2>Outside the lab</h2>
+    <p class="dek">A few photos from campus and from trips around the Southwest.</p>
+    <div class="gal">
+      <figure><img src="img/campus.jpg" alt="Saifur standing in front of The University of Texas at El Paso sign on a sunny day" width="800" height="1000" loading="lazy"><figcaption>UTEP campus</figcaption></figure>
+      <figure><img src="img/aspens.jpg" alt="Saifur leaning on a wooden fence in front of yellow autumn aspens" width="800" height="1000" loading="lazy"><figcaption>Fall colors</figcaption></figure>
+      <figure><img src="img/canyon.jpg" alt="Saifur seen from behind, looking down a river canyon" width="800" height="1000" loading="lazy"><figcaption>A canyon overlook</figcaption></figure>
+      <figure><img src="img/lake.jpg" alt="Saifur standing on a snowy lakeshore under a deep blue sky" width="800" height="1000" loading="lazy"><figcaption>Lakeside after a snowfall</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+#contact{background:var(--soft)}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.ct p{margin:0 0 8px;max-width:36em}
+.mail{font:600 clamp(20px,2.6vw,26px)/1.3 var(--serif);overflow-wrap:anywhere;color:var(--ink)!important}
+.ct .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px/1 "Inter",sans-serif;cursor:pointer}
+.btn:hover{border-color:var(--acc);color:var(--acc);text-decoration:none}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.foot{margin-top:clamp(32px,5vw,48px);font-size:14px;color:var(--mute)}
+@media (max-width:720px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer>
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="ct">
+      <div>
+        <p>Email is the best way to reach me. I'm always glad to talk about research or possible collaborations.</p>
+        <p class="mail">mmazumder@miners.utep.edu</p>
+        <div class="row">
+          <button class="btn pri" id="copy" type="button">Copy email</button>
+          <a class="btn" href="https://scholar.google.com/citations?user=VRq9UuoAAAAJ&amp;hl=en">Google Scholar</a>
+          <a class="btn" href="https://github.com/SaifurRahmanShishir">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/md-saifur-rahman-mazumder">LinkedIn</a>
+        </div>
+      </div>
+      <p>The University of Texas at El Paso<br>El Paso, Texas</p>
+    </div>
+    <p class="foot">© 2026 MD Saifur Rahman Mazumder. Last updated December 2026.</p>
+  </div>
+</section>
+</footer>
+
+<script>
+{
+  const flash = (b, msg, back) => { b.textContent = msg; setTimeout(() => { b.textContent = back; }, 2000); };
+  document.getElementById('copy').addEventListener('click', async (e) => {
+    try { await navigator.clipboard.writeText('mmazumder@miners.utep.edu'); flash(e.currentTarget, 'Copied', 'Copy email'); }
+    catch (err) { flash(e.currentTarget, 'Select the address', 'Copy email'); }
+  });
+  for (const b of document.querySelectorAll('.bib button')) {
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.nextElementSibling.textContent); flash(b, 'Copied', 'Copy'); }
+      catch (err) { flash(b, 'Select the text', 'Copy'); }
+    });
+  }
+}
+</script>
+</body>
+</html>
